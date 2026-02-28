@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Junte-se a nós no nosso dia especial em Outubro">
+    <title>Nosso Casamento - Outubro 2026</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">Nosso Casamento</div>
+            <ul class="nav-menu">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#couple">Nossa História</a></li>
+                <li><a href="#event">Evento</a></li>
+                <li><a href="#rsvp">Confirmar Presença</a></li>
+                <li><a href="#gallery">Galeria</a></li>
+            </ul>
+            <button class="hamburger" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Vamos nos Casar!</h1>
+            <div class="hero-names">
+                <span class="name">Wendell</span>
+                <span class="ampersand">&</span>
+                <span class="name">Luana</span>
+            </div>
+            <p class="hero-date">Outubro 2026</p>
+            <div class="countdown" id="countdown">
+                <div class="countdown-item">
+                    <span class="countdown-value" id="days">--</span>
+                    <span class="countdown-label">Dias</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-value" id="hours">--</span>
+                    <span class="countdown-label">Horas</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-value" id="minutes">--</span>
+                    <span class="countdown-label">Minutos</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-value" id="seconds">--</span>
+                    <span class="countdown-label">Segundos</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="couple" class="section couple">
+        <div class="container">
+            <h2 class="section-title">Nossa História</h2>
+            <div class="couple-content">
+                <div class="couple-text">
+                    <p>Toda história de amor é linda, mas a nossa é a nossa favorita. Nos conhecemos, rimos, nos apaixonamos, e agora mal podemos esperar para passar o resto de nossas vidas juntos.</p>
+                    <p>Junte-se a nós para celebrar o início do nosso para sempre.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="event" class="section event">
+        <div class="container">
+            <h2 class="section-title">Detalhes do Evento</h2>
+            <div class="event-cards">
+                <div class="event-card event-card-single">
+                    <div class="event-icon">💒</div>
+                    <h3>Cerimônia e Festa</h3>
+                    <p class="event-time">16:00</p>
+                    <p class="event-location">Nome do Local</p>
+                    <p class="event-address">O endereço será atualizado em breve</p>
+                    <p class="event-note">Cerimônia e celebração no mesmo local</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="rsvp" class="section rsvp">
+        <div class="container">
+            <h2 class="section-title">Confirmar Presença</h2>
+            <div class="rsvp-content">
+                <p class="rsvp-subtitle">Por favor, confirme sua presença</p>
+                <form id="rsvpForm" class="rsvp-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Seu Nome Completo" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Seu E-mail" required>
+                    </div>
+                    <div class="form-group">
+                        <select id="attending" name="attending" required>
+                            <option value="">Você vai comparecer?</option>
+                            <option value="yes">Confirmo Presença</option>
+                            <option value="no">Não Poderei Comparecer</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <input type="number" id="guests" name="guests" placeholder="Número de Acompanhantes" min="1" max="10">
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="Restrições alimentares ou pedidos especiais" rows="4"></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Enviar Confirmação</button>
+                </form>
+                <div id="formMessage" class="form-message"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="section gallery">
+        <div class="container">
+            <h2 class="section-title">Galeria</h2>
+            <div class="gallery-grid" id="galleryGrid">
+                <div class="gallery-item">
+                    <img src="assets/images/photo1.jpg" alt="Foto 1" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/photo2.jpg" alt="Foto 2" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/photo3.jpg" alt="Foto 3" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/photo4.jpg" alt="Foto 4" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/photo5.jpg" alt="Foto 5" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/images/photo6.jpg" alt="Foto 6" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Wendell & Luana. Feito com ❤️</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
